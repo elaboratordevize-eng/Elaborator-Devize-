@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Составление строительных смет в Кишинёве и по всей Молдове. Точный расчёт, проверка и оптимизация смет.">
+  <title>Elaborator Devize — Составление строительных смет</title>
+  <style>
+    * {
+      margin: 0; padding: 0;
+      box-sizing: border-box;
+      font-family: "Inter", Arial, sans-serif;
+    }
+
+    body {
+      background-color: #f9f9f9;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 2rem;
+      background: white;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    .lang-switch button {
+      background: none;
+      border: none;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-left: .5rem;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 5rem 2rem;
+      background: #fff;
+    }
+
+    .hero h1 {
+      font-size: 2rem;
+      color: #003366;
+      margin-bottom: 1rem;
+    }
+
+    .hero p {
+      font-size: 1.1rem;
+      color: #444;
+      margin-bottom: 2rem;
+    }
+
+    .btn {
+      background: #007bff;
+      color: white;
+      border: none;
+      padding: 0.8rem 1.5rem;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 1rem;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 3rem auto;
+      padding: 0 1rem;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    }
+
+    section h2 {
+      text-align: center;
+      color: #003366;
+      margin: 2rem 0 1rem;
+    }
+
+    .services ul {
+      list-style: none;
+      padding: 1rem;
+    }
+
+    .services li {
+      margin: .5rem 0;
+      padding-left: 1rem;
+      position: relative;
+    }
+
+    .services li::before {
+      content: "✔";
+      color: #007bff;
+      position: absolute;
+      left: 0;
+    }
+
+    .contact-form {
+      text-align: center;
+      padding: 2rem;
+    }
+
+    .contact-form input, .contact-form textarea {
+      width: 100%;
+      max-width: 500px;
+      padding: .8rem;
+      margin: .5rem 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #fff;
+      border-top: 1px solid #ddd;
+      font-size: 0.9rem;
+      color: #555;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 1.6rem; }
+      header { flex-direction: column; gap: .5rem; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div><strong>Elaborator Devize</strong></div>
+    <div class="lang-switch">
+      <button onclick="setLang('ru')">🇷🇺 RU</button>
+      <button onclick="setLang('ro')">🇷🇴 RO</button>
+    </div>
+  </header>
+
+  <div class="hero">
+    <h1 data-ru="Составление строительных смет"
+        data-ro="Elaborarea devizelor de construcții">Составление строительных смет</h1>
+    <p data-ru="Профессиональный расчёт и проверка смет любой сложности"
+       data-ro="Calcul profesional și verificare a devizelor de orice complexitate">
+       Профессиональный расчёт и проверка смет любой сложности
+    </p>
+    <button class="btn" data-ru="Заказать расчёт" data-ro="Comandă deviz">Заказать расчёт</button>
+  </div>
+
+  <section class="about">
+    <h2 data-ru="Обо мне" data-ro="Despre mine">Обо мне</h2>
+    <p style="padding: 1rem 2rem;" data-ru="Опыт работы в сфере строительства и составления смет более 10 лет. Работаю точно, по нормам и с учётом всех деталей проекта."
+       data-ro="Experiență de peste 10 ani în domeniul construcțiilor și elaborării devizelor. Lucrez precis, conform normativelor și tuturor detaliilor proiectului.">
+       Опыт работы в сфере строительства и составления смет более 10 лет. Работаю точно, по нормам и с учётом всех деталей проекта.
+    </p>
+  </section>
+
+  <section class="services">
+    <h2 data-ru="Услуги" data-ro="Servicii">Услуги</h2>
+    <ul>
+      <li data-ru="Расчёт смет на строительство" data-ro="Calculul devizelor de construcție">Расчёт смет на строительство</li>
+      <li data-ru="Проверка и корректировка смет" data-ro="Verificarea și corectarea devizelor">Проверка и корректировка смет</li>
+      <li data-ru="Оптимизация стоимости работ" data-ro="Optimizarea costurilor lucrărilor">Оптимизация стоимости работ</li>
+      <li data-ru="Составление актов выполненных работ (Formular 2, 3 și altele)" data-ro="Întocmirea actelor de lucrări executate (Formular 2, 3 și altele)">Составление актов выполненных работ (Formular 2, 3 și altele)</li>
+    </ul>
+  </section>
+
+  <section class="advantages">
+    <h2 data-ru="Преимущества" data-ro="Avantaje">Преимущества</h2>
+    <ul style="list-style:none; padding:1rem 2rem;">
+      <li data-ru="Точность и прозрачность расчётов" data-ro="Precizie și transparență în calcule">Точность и прозрачность расчётов</li>
+      <li data-ru="Работа по нормативам СНиП și MD" data-ro="Lucru conform normativelor СНиП și MD">Работа по нормативам СНиП și MD</li>
+      <li data-ru="Индивидуальный подход к каждому проекту" data-ro="Abordare individuală pentru fiecare proiect">Индивидуальный подход к каждому проекту</li>
+    </ul>
+  </section>
+
+  <section class="contact-form">
+    <h2 data-ru="Связаться со мной" data-ro="Contactează-mă">Связаться со мной</h2>
+    <form>
+      <input type="text" placeholder="Имя / Nume" required><br>
+      <input type="email" placeholder="E-mail" required><br>
+      <textarea rows="4" placeholder="Сообщение / Mesaj"></textarea><br>
+      <button class="btn" data-ru="Отправить" data-ro="Trimite">Отправить</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>📞 +373 621 71 416 | ✉️ elaboratordevize@gmail.com</p>
+    <p>Кишинёв, Молдова</p>
+    <p>© 2025 Elaborator Devize</p>
+  </footer>
+
+  <script>
+    function setLang(lang) {
+      document.querySelectorAll("[data-" + lang + "]").forEach(el => {
+        el.textContent = el.getAttribute("data-" + lang);
+      });
+    }
+  </script>
+</body>
+</html>
